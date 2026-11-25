@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastUpdated": "2026-11-18T06:11:56.000Z",
+    "lastUpdated": "2026-11-25T06:17:27.633Z",
     "note": "Single source of truth for the INLAND opportunity pipeline. Written by the Scout (Claude), edited by collaborators via the dashboard, and read by the Producer (Claude). Do not rename fields without updating the dashboard and the _inland playbooks."
   },
   "opportunities": [
@@ -2501,6 +2501,42 @@
       "notes": "",
       "addedBy": "scout",
       "addedAt": "2026-11-18",
+      "history": []
+    },
+    {
+      "id": "creative-europe-literary-works-2027",
+      "title": "Creative Europe — Circulation of European Literary Works (CREA-CULT-2027-LIT)",
+      "funder": "European Union — Creative Europe (EACEA)",
+      "channel": "public-fund",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2027-LIT",
+      "deadline": "2027-01-27",
+      "budget": "Lump-sum grants up to €300,000 per project (~36 months)",
+      "eligibility": "Publishers (or groups of publishers) established in a Creative Europe country — INLAND qualifies as an Italy-based publisher proposing to translate, publish and circulate a package of eligible European literary works.",
+      "fit": 3,
+      "fitRationale": "Genuine open EU call, distinct from the Cooperation strand already on the board, with a large budget and direct publisher eligibility. Held at 3 because it funds a translation/circulation PACKAGE of literary works — a real pivot from INLAND's single-visual-edition model — though literary reportage is explicitly in scope and INLAND is exactly the kind of publisher the call targets.",
+      "territory": "Europe (open) — angle: translate & circulate INLAND long-form literary reportage (e.g. Isole Minori / an Arbëreshë-Albania minority-language package / a future Balkan borderland edition) across EU languages.",
+      "requiredDocs": [
+        "Project description (translation + distribution + promotion strategy for the package)",
+        "List of eligible literary works in the package + rights/licence confirmation",
+        "Professional literary translator contracts / CVs",
+        "Budget (lump-sum work packages)",
+        "Timeline (36 months)",
+        "Proof of publisher status / international track record (published issues)"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/creative-europe-literary-works-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "",
+      "addedBy": "scout",
+      "addedAt": "2026-11-25",
       "history": []
     }
   ]
