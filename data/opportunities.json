@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastUpdated": "2026-11-25T06:17:27.633Z",
+    "lastUpdated": "2026-12-09T06:14:53.456Z",
     "note": "Single source of truth for the INLAND opportunity pipeline. Written by the Scout (Claude), edited by collaborators via the dashboard, and read by the Producer (Claude). Do not rename fields without updating the dashboard and the _inland playbooks."
   },
   "opportunities": [
@@ -2537,6 +2537,41 @@
       "notes": "",
       "addedBy": "scout",
       "addedAt": "2026-11-25",
+      "history": []
+    },
+    {
+      "id": "hasselblad-photobook-grant-2027",
+      "title": "Hasselblad Foundation — Photo Book Grants [RADAR: 2026 closed, annual; 2027 round opens early 2027]",
+      "funder": "Hasselblad Foundation (Gothenburg)",
+      "channel": "public-fund",
+      "link": "https://www.hasselbladfoundation.org/en/stipend/photo-book-fellowships/",
+      "deadline": "2027-04-01",
+      "budget": "SEK 100,000 (~€8,700) per grant; two grants awarded (international since 2025)",
+      "eligibility": "Open to all professionals working with photography — photographers, artists, curators, researchers, writers — individually or as a group, internationally. Project must be a largely edited-and-designed but UNPUBLISHED photo book. INLAND (Italy publisher) qualifies with an edition in late-stage layout.",
+      "fit": 4,
+      "fitRationale": "Cleanest structural fit on the board: funds production of an unpublished, largely edited-and-designed photo book — INLAND’s exact output and cost centre — and is explicitly open to publishers/writers, not only an individual photographer. Held at 4 by the modest per-grant amount (part of print, not a full field year), the ‘photo book’ framing, and the 2027 call not yet being live (RADAR).",
+      "territory": "Open — pairs with whichever edition is closest to a finished, unpublished book dummy when the 2027 call opens (lead candidates: the drafted Georgia / Tunisia / Rwanda–Angola bodies of work shaped into a dummy; or a forthcoming Balkan-borderland / Arbëreshë–Albania edition brought to layout). The grant sets no territory; only production stage.",
+      "requiredDocs": [
+        "Book dummy / full layout (PDF, largely edited & designed, unpublished)",
+        "Project description (in English)",
+        "Applicant bio / CV (publisher + edition photographer)",
+        "Budget / production plan to print"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/hasselblad-photobook-grant-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "",
+      "addedBy": "scout",
+      "addedAt": "2026-12-09",
+      "votes": {},
       "history": []
     }
   ]
