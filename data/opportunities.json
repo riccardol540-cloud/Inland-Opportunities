@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastUpdated": "2026-12-09T06:14:53.456Z",
+    "lastUpdated": "2026-12-16T06:10:00.000Z",
     "note": "Single source of truth for the INLAND opportunity pipeline. Written by the Scout (Claude), edited by collaborators via the dashboard, and read by the Producer (Claude). Do not rename fields without updating the dashboard and the _inland playbooks."
   },
   "opportunities": [
@@ -2573,6 +2573,114 @@
       "addedAt": "2026-12-09",
       "votes": {},
       "history": []
+    },
+    {
+      "id": "fotografia-europea-2027",
+      "title": "Fotografia Europea 2027 (Reggio Emilia) — Open Call, theme \"Imparare dagli altri / Learning from others\"",
+      "funder": "Fondazione Palazzo Magnani / Comune di Reggio Emilia (Fotografia Europea)",
+      "channel": "partnership",
+      "link": "https://www.fotografiaeuropea.it/en/",
+      "deadline": "2027-01-15",
+      "budget": "€3,000 production/installation contribution per selected project + inclusion in the official festival circuit (festival 22 Apr–6 Jun 2027)",
+      "eligibility": "International open call tied to a major Italian photography festival; photographers/artists submit a project on the year's theme. INLAND (Italy-based, published) is eligible to submit an existing or proposed body of work.",
+      "fit": 4,
+      "fitRationale": "The 2027 theme 'Imparare dagli altri / Learning from others' is almost a paraphrase of INLAND's method — learning a place by listening to its custodians; a top-tier Italian festival on INLAND's home ground, open now, with a real production contribution and strong curatorial visibility. Held just under 5 because €3k + circuit is a visibility/relationship foothold, not full edition funding.",
+      "territory": "Open — theme-led. Lead (Italy-anchored, on-theme): the Arbëreshë (Albanian-speaking, Byzantine-rite Calabria/Basilicata/Sicily) or Griko (Salento) language-island custodians, framed as intergenerational/cross-cultural transmission ('learning from others') of endangered language, ritual lament and the Easter Vallja. Alt: place an existing INLAND body of work (Isole Minori / Georgia / Faroe) under the 'learning from others' frame.",
+      "requiredDocs": [
+        "Project / image series on the theme 'Imparare dagli altri' (Learning from others)",
+        "Project statement tying the work to the theme",
+        "Photographer/author bio + track record (published issues)",
+        "Submission via the official Fotografia Europea open-call form"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/fotografia-europea-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "OPEN NOW — Open Call for the 22nd edition opened 27 Nov 2026; deadline ~15 Jan 2027 (confirm exact date/time, eligibility and the €3,000 terms on fotografiaeuropea.it — primary page not fetchable from the scan environment; details cross-corroborated across Stampa Reggiana, Reggionline, Il Resto del Carlino, Tipomagazine). Festival runs 22 Apr–6 Jun 2027, theme 'Imparare dagli altri'. Companion under-35 call tied to the festival: Giovane Fotografia Italiana | Luigi Ghirri Award (theme 'Reti/Networks', closes ~6 Jan 2027) — only if an under-35 author fronts it.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-16",
+      "history": [],
+      "votes": {},
+      "country": "Italy"
+    },
+    {
+      "id": "grand-prix-images-vevey-2027",
+      "title": "Grand Prix Images Vevey 2027/2028 + Images Vevey Book Award [RADAR: biennial, opens early 2027]",
+      "funder": "Festival Images Vevey (Switzerland)",
+      "channel": "public-fund",
+      "link": "https://www.images.ch/en/grand-prix-images-vevey/",
+      "deadline": "2027-02-25",
+      "budget": "Grand Prix: CHF 40,000 (~€42,000) production grant to develop a new photographic project over a year, premiered at the next Biennale; Images Vevey Book Award: grant to produce a photobook co-published by/with Images Vevey. ~CHF 70k+ in grants across the cycle.",
+      "eligibility": "Open internationally to professional artists and photographers, and those in training; no nationality restriction. One project per entrant, but may apply to both the Grand Prix and the Book Award. INLAND / its commissioned photographer eligible. Small entry fee (≈€60 Grand Prix / €30 Book Award, confirm).",
+      "fit": 4,
+      "fitRationale": "A rare true PRODUCTION grant (not a prize): CHF 40,000 to develop a NEW project over a full year is almost exactly the shape of financing an INLAND edition's field year, and the companion Book Award funds the printed object with a serious co-publisher. Open eligibility, cinematic/essayistic register. Held at 4 by the biennial timing (next cycle not yet open) and the single-project cap.",
+      "territory": "Open — fund the field year of a new edition. Lead candidate: the pursued Albania edition's Lab/Tosk iso-polyphony custodians (Gjirokastër/Përmet/Vlorë — endangered UNESCO oral tradition, named ageing custodians, seasonal gatherings); alts: the Aromanian/Vlach transhumance world (southern Balkans) or an Italy-anchored Arbëreshë/Sardinian thread. The Book Award pairs with whichever edition is closest to a finished dummy.",
+      "requiredDocs": [
+        "Project proposal for a new body of work (Grand Prix) and/or an unpublished book project (Book Award)",
+        "Image edit / visual sample",
+        "Photographer/author bio + track record",
+        "Online registration via images.ch (+ entry fee); nominated candidates submit a complete file at stage 2"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/grand-prix-images-vevey-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "RADAR — awarded every two years. The 2025/2026 cycle closed 25 Feb 2025 and premiered at Biennale Images Vevey (Sept 2026); the next (2027/2028) cycle is expected to open in early 2027 with a ~late-Feb deadline (deadline field is an ESTIMATE). images.ch not fetchable from the scan environment — amounts/eligibility cross-corroborated via e-flux, PhMuseum and All About Photo; confirm the 2027/2028 opening, deadline, fee and terms on images.ch before acting. Grand Prix = new-project creation grant; Book Award = photobook co-published with Images Vevey (one project per entrant; may apply to both).",
+      "addedBy": "scout",
+      "addedAt": "2026-12-16",
+      "history": [],
+      "votes": {},
+      "country": ""
+    },
+    {
+      "id": "luma-rencontres-dummy-book-2027",
+      "title": "LUMA Rencontres Dummy Book Award 2027 (Arles) — photobook production grant [RADAR: annual, opens ~March 2027]",
+      "funder": "Les Rencontres d'Arles + LUMA Foundation",
+      "channel": "public-fund",
+      "link": "https://www.rencontres-arles.com/en/le-prix-du-livre/",
+      "deadline": "2027-05-13",
+      "budget": "€25,000 production grant (incl. ~€3,000 royalties) to turn an unpublished dummy into a photobook co-published by Les Rencontres d'Arles and a publisher; winner announced during Arles opening week. Free to enter.",
+      "eligibility": "Open internationally to professional photographers and artists using photography, with an unpublished book dummy. INLAND (publisher) / its edition photographer eligible. Two-step: online form + a physical dummy mailed to Arles.",
+      "fit": 4,
+      "fitRationale": "Clean structural fit and INLAND's exact output: a €25,000 grant to produce and co-publish an unpublished photobook, premiered on one of photography's biggest stages (Les Rencontres d'Arles). Larger than the board's Hasselblad photobook grant and tied to the Arles platform. Held at 4 by the single-project / unpublished-dummy requirement and the physical-dummy logistics; applicant is the author.",
+      "territory": "Open — pairs with whichever edition is closest to a finished, unpublished dummy when the call opens (lead candidates: the drafted Georgia / Tunisia / Rwanda–Angola bodies shaped into a dummy, or a forthcoming Arbëreshë–Albania / Balkan-borderland edition brought to layout). The grant sets no territory, only production stage.",
+      "requiredDocs": [
+        "Unpublished book dummy (physical copy mailed to Arles) + online registration form",
+        "Project description (French or English)",
+        "Photographer/author bio",
+        "Second physical copy if shortlisted/winning"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/luma-rencontres-dummy-book-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "RADAR / annual — the 2026 cycle closed (dummies postmarked by 13 May 2026; winner announced 10 Jul 2026 at Arles). The 2027 cycle is expected to open ~March 2027 with a ~mid-May deadline (deadline field is an ESTIMATE). rencontres-arles.com not fetchable from the scan environment — terms cross-corroborated via PhMuseum, L'Œil de la Photographie, All About Photo and Fast Forward; confirm the 2027 opening, deadline, link and terms before acting. Distinct from the board's Hasselblad Photo Book grant (SEK 100k, Gothenburg): bigger (€25k), Arles platform, requires a physical dummy. Complements it as a second photobook-production route.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-16",
+      "history": [],
+      "votes": {},
+      "country": ""
     }
   ]
 }
