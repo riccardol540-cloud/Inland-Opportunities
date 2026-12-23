@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastUpdated": "2026-12-16T06:10:00.000Z",
+    "lastUpdated": "2026-12-23T06:10:00.000Z",
     "note": "Single source of truth for the INLAND opportunity pipeline. Written by the Scout (Claude), edited by collaborators via the dashboard, and read by the Producer (Claude). Do not rename fields without updating the dashboard and the _inland playbooks."
   },
   "opportunities": [
@@ -1469,7 +1469,7 @@
       "funder": "European Union (Creative Europe), implemented by Goethe-Institut",
       "channel": "cultural-institute",
       "link": "https://www.goethe.de/en/kul/foe/cmm.html",
-      "deadline": "2026-10-31",
+      "deadline": "2027-04-30",
       "budget": "Travel + subsistence contribution for a 7–60 day mobility (groups 7–21 days) with individual top-ups; not a production grant",
       "eligibility": "Artists/cultural professionals legally resident in the 41 Creative Europe countries (Italy included), 18+, active in an eligible sector; individuals or groups of up to five. INLAND's editors/photographers qualify directly — no consortium, no co-financing.",
       "fit": 3,
@@ -2681,6 +2681,114 @@
       "history": [],
       "votes": {},
       "country": ""
+    },
+    {
+      "id": "prince-claus-seed-2027",
+      "title": "Prince Claus Seed Awards 2027 — €5,000 for emerging artists & cultural practitioners",
+      "funder": "Prince Claus Fund (Amsterdam)",
+      "channel": "partnership",
+      "link": "https://princeclausfund.nl/open-calls",
+      "deadline": "2027-01-11",
+      "budget": "€5,000 each to 100 recipients (unrestricted practice-development grant)",
+      "eligibility": "Open to EMERGING artists/cultural practitioners RESIDENT in the Fund's eligible regions — Africa, Asia, Latin America, the Caribbean, Eastern Europe (incl. the Western Balkans) and the Middle East. Western Europe / the EU are NOT eligible, so INLAND (Italy) cannot apply as lead — its only route is to support an in-region emerging practitioner who fronts the application, with INLAND as collaborating publisher/mentor (the Kashmir embassy-partner model applied to an individual).",
+      "fit": 3,
+      "fitRationale": "On-profile thematically and currently URGENT, but held at 3 because INLAND cannot lead (Western Europe ineligible), the award is small (€5,000 individual development funding, not edition production), and it rewards an emerging practitioner's own practice rather than a house commission.",
+      "territory": "Prince-Claus-eligible geographies only. Lead fit: the pursued ALBANIA edition (Western Balkans are eligible) fronted by an emerging Albanian photographer — Lab/Tosk iso-polyphony custodians (Gjirokastër/Përmet/Vlorë), the northern-Alps Kanun world, or Aromanian/Vlach transhumance — with INLAND as publishing partner. Alts: Rwanda / Angola (in-progress) or Uzbekistan (research) via a locally-resident emerging practitioner.",
+      "requiredDocs": [
+        "Pitch video/audio (≤3 min): 'What drives you as an artist?'",
+        "Practice statement / short project description (in-region practitioner's voice)",
+        "Portfolio / work samples of the emerging practitioner",
+        "Applicant profile (resident in an eligible region; emerging career stage)"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/prince-claus-seed-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "URGENT — closes 11 Jan 2027, 17:00 Amsterdam time, or EARLIER if the call hits its 2,000-application cap (apply early). Decisions by mid-July 2027; apply via the Prince Claus Awards Platform. Binding constraint: INLAND (Italy) is NOT a direct applicant — needs an in-region emerging practitioner to front it, so only actionable this cycle if one can be lined up fast (Albania/Western Balkans is the eligible-region lead). Primary sources (princeclausfund.nl, on-the-move.org) did not resolve under this session's network policy — deadline/amount/cap cross-corroborated via grant aggregators; re-confirm the 2027 eligible-country list, the 'emerging' definition and whether a non-eligible-region collaborator may be named, on princeclausfund.nl.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-23",
+      "history": [],
+      "votes": {},
+      "country": "Albania / Rwanda / Angola / Uzbekistan (practitioner-led)"
+    },
+    {
+      "id": "kassel-dummy-award-2027",
+      "title": "The Dummy Award 2027 (Kassel Fotobookfestival / The PhotoBookMuseum) [RADAR: annual, opens ~autumn]",
+      "funder": "The PhotoBookMuseum (Cologne) with MAS Matbaa (Istanbul) — founded by Kassel Fotobookfestival",
+      "channel": "public-fund",
+      "link": "https://fotobookfestival.org",
+      "deadline": "2027-02-15",
+      "budget": "Entry fee ~€36–44; prize = ~50 shortlisted dummies exhibited internationally + one project published (recent cycles produced by MAS Matbaa). No cash production grant.",
+      "eligibility": "Open internationally to photographers/publishers with an UNPUBLISHED photobook dummy. INLAND (Italy publisher) / its edition photographer eligible with an edition brought to dummy stage.",
+      "fit": 3,
+      "fitRationale": "Structural bullseye for INLAND's output (an unpublished edition dummy) on a serious international photobook platform, but held at 3: it is exposure + publication of one title plus an entry fee, not a cash production grant, and the applicant carries the dummy. Complements — does not duplicate — the board's two CASH photobook grants (Hasselblad SEK 100k; LUMA Rencontres €25k): this is the lighter exhibition-and-publication route, different jury/platform.",
+      "territory": "Open — pairs with whichever edition is closest to a finished, UNPUBLISHED dummy when the 2027 call opens (drafted Georgia / Tunisia / Rwanda–Angola bodies shaped into a dummy, or a forthcoming Arbëreshë–Albania / Balkan-borderland edition brought to layout). Sets no territory, only production stage.",
+      "requiredDocs": [
+        "Unpublished photobook dummy (physical and/or digital per the 2027 rules)",
+        "Online registration + entry fee (~€36–44)",
+        "Short project description / statement",
+        "Author/publisher details"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/kassel-dummy-award-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "RADAR / annual — the 2027 cycle was not confirmed open at scan (deadline field is an ESTIMATE: recent cycles opened ~Oct and closed late Jan / mid-Feb — 2024 closed 31 Jan, 2025 18 Feb, 2026 ~31 Jan–15 Feb). Run since 2023 by The PhotoBookMuseum (Cologne) + MAS Matbaa, not the Kassel festival directly. Primary source (phmuseum.com) did not resolve under this session's network policy; fotobookfestival.org / dummyaward.org not fetched — dates/fee/prize cross-corroborated via secondaries (PhMuseum 2024–2026 award pages, All About Photo, GUP, Fast Forward). Confirm the 2027 opening/closing, fee, unpublished-only rule and submission mechanics on the official site once the call posts.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-23",
+      "history": [],
+      "votes": {},
+      "country": ""
+    },
+    {
+      "id": "marco-pesaresi-award-2027",
+      "title": "Premio Marco Pesaresi per la Fotografia Contemporanea (SI FEST, Savignano) [RADAR: annual, 2027 call not yet open]",
+      "funder": "Comune di Savignano sul Rubicone + Comune di Rimini + Associazione Savignano Immagini (SI FEST)",
+      "channel": "public-fund",
+      "link": "https://www.sifest.it",
+      "deadline": "2027-08-18",
+      "budget": "€5,000 to the winner to develop a NEW photographic research project, exhibited at the following SI FEST",
+      "eligibility": "Juried documentary-photography award tied to SI FEST, Italy's long-running documentary festival. INLAND applies via / nominates its commissioned edition photographer with a concept-driven new research proposal. (Confirm 2027 nationality/residence rules on sifest.it.)",
+      "fit": 4,
+      "fitRationale": "Strong register match and absent from the board: an ITALIAN, documentary, place-based PRODUCTION award for NEW research work with festival exhibition — close to the shape of an edition's photographic spine, on INLAND's home ground. Held just under 5 by the modest budget (€5,000 = part of a field push, not a full edition) and the individual-photographer applicant model.",
+      "territory": "Open / Italy-friendly — lead the most Italy-anchored on-profile thread so the work sits naturally at an Italian festival: the Arbëreshë (Calabria/Basilicata/Sicily — endangered language, ritual laments, Easter Vallja); Sardinia/Barbagia (attittu laments, ceremonial bread; Cabras fassoni reed-boat fishers, building on Issue 03 Isole Minori); or the Apennine aree interne (transhumance & craft). Any in-progress edition's photographer could also carry a proposal.",
+      "requiredDocs": [
+        "Project proposal for a NEW photographic research body of work (concept-driven)",
+        "Image edit / portfolio of prior work",
+        "Photographer bio / CV & track record",
+        "Submission via the official SI FEST / Savignano Immagini open-call form (+ any fee)"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/marco-pesaresi-award-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "RADAR / annual — the 2027 call (for SI FEST 2028) was not yet open at scan; deadline field is an ESTIMATE (2025 call closed 18 Aug 2025; the 2026 winner was announced at the 35th SI FEST opening in Sept 2026 and shows at SI FEST 2027). Primary source (sifest.it) not fetched and phmuseum.com did not resolve under this session's network policy — €5,000 'develop a new project + exhibit at SI FEST' structure, organisers and the Aug-deadline/Sept-announcement pattern cross-corroborated via secondaries (PhMuseum 2025–2026 award pages, Generazione Critica, Il Resto del Carlino, Artribune). Confirm the 2027 deadline, amount and eligibility on sifest.it when it opens. Sister under-35 call tied to Fotografia Europea: Giovane Fotografia Italiana | Premio Luigi Ghirri.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-23",
+      "history": [],
+      "votes": {},
+      "country": "Italy"
     }
   ]
 }
