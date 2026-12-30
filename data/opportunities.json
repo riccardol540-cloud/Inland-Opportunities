@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "lastUpdated": "2026-12-23T06:10:00.000Z",
+    "lastUpdated": "2026-12-30T06:10:00.000Z",
     "note": "Single source of truth for the INLAND opportunity pipeline. Written by the Scout (Claude), edited by collaborators via the dashboard, and read by the Producer (Claude). Do not rename fields without updating the dashboard and the _inland playbooks."
   },
   "opportunities": [
@@ -2789,6 +2789,115 @@
       "history": [],
       "votes": {},
       "country": "Italy"
+    },
+    {
+      "id": "culture-moves-europe-hosts-2026-27",
+      "title": "Culture Moves Europe — Call for Residency Hosts 2026–2027 (Goethe / Creative Europe)",
+      "funder": "European Union (Creative Europe), implemented by Goethe-Institut",
+      "channel": "cultural-institute",
+      "link": "https://culture.ec.europa.eu/culture-moves-europe",
+      "deadline": "2027-01-18",
+      "budget": "Per-day host grant to bring one international resident + resident travel/mobility contribution and possible top-ups (green travel, inclusion); not a production/print grant",
+      "eligibility": "Hosts are organisations or individual artists/cultural professionals legally based in a Creative Europe country (Italy included), active in an eligible sector. INLAND can apply as host to bring an incoming international resident; confirm whether a for-profit publisher qualifies as host.",
+      "fit": 3,
+      "fitRationale": "Distinct from the individual-mobility strand already on the board: this lets INLAND act as HOST and bring a custodian-adjacent artist/photographer/writer from a target territory INTO Italy for 21–90 days — formalising the local-partner relationship a future edition depends on, on EU money. Held at 3: funds a residency exchange, not the edition's field year or print, and for-profit host eligibility must be confirmed. URGENT: closes 18 Jan 2027.",
+      "territory": "Incoming resident from a candidate territory. Leads: Albania (pursued — Lab/Tosk iso-polyphony or northern-Alps Kanun/burrnesha documentarian); Georgia/Armenia (research — highland-tradition photographer/writer); Tunisia/Mediterranean (drafted — a Maghreb lens-based artist on a shared Mediterranean-heritage thread).",
+      "requiredDocs": [
+        "Host profile + eligibility (Creative Europe country; eligible sector)",
+        "Residency project description, host capacity, and the kind of international resident sought",
+        "Proposed residency dates/duration (21–90 days) and hosting plan",
+        "Phase 2 (9 Mar–31 Jul 2027): resident selection + residency info card"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/culture-moves-europe-hosts-2026-27/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "URGENT — hosts apply by 18 Jan 2027; two-phase (resident matching/selection 9 Mar–31 Jul 2027). Distinct from the board's culture-moves-europe-mobility-2026 (individual OUTGOING mobility, RADAR) — this is the HOST / INCOMING strand. Primary sources (culture.ec.europa.eu, on-the-move.org) egress-blocked at scan — deadline/duration/sectors cross-corroborated via the Culture Moves Europe listing and aggregators; re-verify the exact deadline/time, whether a for-profit publisher may apply as host, the daily host grant and resident mobility amounts, eligible sectors and the Phase-2 timeline on culture.ec.europa.eu/culture-moves-europe before committing.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-30",
+      "history": [],
+      "votes": {},
+      "country": ""
+    },
+    {
+      "id": "phmuseum-photography-grant-2027",
+      "title": "PhMuseum 2027 Photography Grant (general / open) [RADAR: opens ~Dec–Jan]",
+      "funder": "PhMuseum",
+      "channel": "public-fund",
+      "link": "https://phmuseum.com/grants",
+      "deadline": "2027-02-18",
+      "budget": "Cash prize pool + production costs and a travel/stay contribution for the main winner; shortlist screening circuit + Bologna exhibition (confirm 2027 split)",
+      "eligibility": "Open worldwide, 18+, professional and emerging. INLAND applies via its commissioned edition photographer presenting an edition's body of work.",
+      "fit": 3,
+      "fitRationale": "The OPEN, all-gender PhMuseum grant — distinct from the board's PhMuseum Women grant (archived). Documentary/visual-storytelling register squarely in INLAND's tradition, run by a respected Italian platform (Bologna) with a serious shortlist circuit (Łódź Fotofestiwal, Kranj Foto Fest, PhMuseum Days). Held at 3: a prize + modest production contribution, not full edition funding, and the applicant must be the individual photographer.",
+      "territory": "Open — pairs with the most exhibition-ready series (lead: Georgia / Issue 02 custodians, or Isole Minori / Issue 03; or in-progress Tunisia / Rwanda–Angola field work once a coherent edit exists), framed as cultural continuity.",
+      "requiredDocs": [
+        "Cohesive project series edit (body of work)",
+        "Project statement / narrative",
+        "Photographer bio",
+        "Entry fee (reduced early-bird; confirm 2027 amount)"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/phmuseum-photography-grant-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "RADAR — the 2026 (14th) edition closed 19 Feb 2026 (reduced-fee early deadline ~29 Jan); the deadline shown (~18 Feb 2027) is an ESTIMATE for the 15th edition, which typically opens ~Dec–Jan. phmuseum.com egress-blocked at scan — 2026 terms (prize incl. production costs + travel/stay, Łódź/Kranj/PhMuseum Days circuit, Bologna exhibition) cross-corroborated via PhMuseum award/news pages and aggregators; confirm the 2027 dates, cash split, theme (open vs set), fee/waiver and image specs on phmuseum.com/grants when the call posts. Fills the gap for the general PhMuseum grant, never previously on the board (companion: the archived phmuseum-women-photographers-2026).",
+      "addedBy": "scout",
+      "addedAt": "2026-12-30",
+      "history": [],
+      "votes": {},
+      "country": ""
+    },
+    {
+      "id": "compagnia-san-paolo-obiettivo-cultura-2027",
+      "title": "Fondazione Compagnia di San Paolo — Obiettivo Cultura (aree interne / territori fragili)",
+      "funder": "Fondazione Compagnia di San Paolo (Turin)",
+      "channel": "public-fund",
+      "link": "https://www.compagniadisanpaolo.it/it/le-nostre-sfide/obiettivo-cultura/",
+      "deadline": "2027-04-05",
+      "budget": "Varies by line (regional cultural grants, typically tens of thousands of euros; co-funding usually required)",
+      "eligibility": "Lead applicants are generally NON-PROFIT cultural bodies / public entities active in Piedmont, Liguria and Valle d'Aosta. INLAND (a for-profit publisher) is NOT an eligible lead — it joins as documentation & publishing partner of a regional non-profit lead (the Cariplo / Kashmir-partner model).",
+      "fit": 3,
+      "fitRationale": "The most on-profile major north-west Italian foundation that was absent from the board (which held Cariplo but not San Paolo). Obiettivo Cultura explicitly prioritises strengthening aree interne e territori più fragili — a clean home for an INLAND edition on an under-documented Alpine/Apennine minority. Held at 3 by the non-profit-lead requirement and the event/territory (not magazine) framing.",
+      "territory": "Piedmont / Liguria / Valle d'Aosta (funder geography), per research-angle.md: Walser Germanic Alpine language islands (Macugnaga, Alagna Valsesia, Formazza — endangered Töitschu/Titsch, high-Alpine transhumance, timber architecture, seasonal festivals); Occitan & Francoprovençal valleys (endangered languages, pastoral/craft cycles, winter masked traditions); Ligurian/Apennine aree interne (depopulating villages, terraced agriculture, chestnut & herding economies).",
+      "requiredDocs": [
+        "Project concept (aree-interne / cultural-continuity aim; custodians, places, seasonal scenes; INLAND's documentation/publishing role)",
+        "Piedmont/Liguria/VdA non-profit cultural organisation as LEAD applicant + INLAND as partner (letters)",
+        "Budget showing required co-funding and work plan",
+        "Timeline; regional venue/partner",
+        "Track record (published issues; partner's cultural activity)"
+      ],
+      "researched": true,
+      "flagged": false,
+      "production": "none",
+      "documents": [
+        {
+          "label": "Research brief",
+          "url": "https://github.com/riccardol540-cloud/Inland-Opportunities/blob/main/editions/compagnia-san-paolo-obiettivo-cultura-2027/research-brief.md"
+        }
+      ],
+      "status": "new",
+      "owner": "",
+      "notes": "Open line referenced: 'Festival partecipativi 2027' (deadline ~5 Apr 2027); other Obiettivo Cultura lines run on their own windows — confirm the current ones. Binding constraint: the lead must be a Piedmont/Liguria/VdA non-profit cultural org — line one up with INLAND as publishing/documentation partner. compagniadisanpaolo.it egress-blocked at scan — lines/priorities (aree interne / territori fragili) cross-corroborated via Compagnia di San Paolo news and Italian bando aggregators; confirm current open lines, deadlines, whether a for-profit publisher may be a named non-lead partner, per-line budgets, co-funding rate and eligible costs on compagniadisanpaolo.it. Extends the board's Lombardy/Piedmont foundation channel (fondazione-cariplo-nuovi-ponti-2026, regione-lombardia-cultura-2026) into Piedmont/Liguria/Valle d'Aosta.",
+      "addedBy": "scout",
+      "addedAt": "2026-12-30",
+      "history": [],
+      "votes": {},
+      "country": "Italy (Piedmont/Liguria/Valle d'Aosta)"
     }
   ]
 }
